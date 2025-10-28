@@ -1,0 +1,124 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:cardview="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Valid Actions -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/saveSettingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Settings"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Log Out"
+            android:backgroundTint="#FF9800"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/helpButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Help"
+            android:backgroundTint="#03A9F4"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Crash Buttons -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/classCastCrashButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Trigger ClassCast Crash"
+            android:backgroundTint="#B00020"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/numberFormatCrashButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Trigger NumberFormat Crash"
+            android:backgroundTint="#B00020"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        cardview:cardElevation="6dp"
+        cardview:cardCornerRadius="12dp">
+
+        <Button
+            android:id="@+id/fileCrashButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Trigger File Crash"
+            android:backgroundTint="#B00020"
+            android:textColor="#FFFFFF"
+            android:padding="12dp" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>
